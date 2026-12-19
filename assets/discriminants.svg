@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="334" viewBox="0 0 1400 334" role="img" aria-labelledby="title desc" font-family="IBM Plex Mono, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="31" font-weight="600">
+  <title id="title">Two discriminants at q = 17</title>
+  <desc id="desc">−11062769241414341239970603495681493737981374532130995 and −11061733404916469626152098526056073213151599377977031. Each digit punches one of ten rows, with zero at the top.</desc>
+  <defs>
+    <path id="card" d="M7 0H1360L1400 40V153Q1400 160 1393 160H7Q0 160 0 153V7Q0 0 7 0Z"/>
+    <pattern id="column" width="24" height="10" x="64" y="50" patternUnits="userSpaceOnUse">
+      <rect x="8" y="4" width="8" height="2" fill="#704935" opacity=".25"/>
+    </pattern>
+    <g id="ruling">
+      <path d="M64 50H1336V150H64Z" fill="url(#column)"/>
+      <path d="M16 47H1384 M64 47V153 M1336 47V153 M136 47v106 M256 47v106 M376 47v106 M496 47v106 M616 47v106 M736 47v106 M856 47v106 M976 47v106 M1096 47v106 M1216 47v106" fill="none" stroke="#ae624a" stroke-width="1.4" opacity=".55"/>
+      <g fill="#935043" font-size="15" text-anchor="middle">
+        <text x="36" y="61">0</text><text x="36" y="150">9</text>
+        <text x="1368" y="61">0</text><text x="1368" y="150">9</text>
+      </g>
+    </g>
+  </defs>
+  <g transform="translate(0 0)">
+    <use href="#card" fill="#ffe8b7"/>
+    <use href="#ruling"/>
+    <rect x="17" y="8" width="39" height="35" rx="3" fill="#cc3822"/>
+    <path d="M25 25.5h23" stroke="#fff7e4" stroke-width="5"/>
+    <text y="36" text-anchor="middle" fill="#36243a"><tspan x="76">1</tspan><tspan x="100">1</tspan><tspan x="124">0</tspan><tspan x="148">6</tspan><tspan x="172">2</tspan><tspan x="196">7</tspan><tspan x="220">6</tspan><tspan x="244">9</tspan><tspan x="268">2</tspan><tspan x="292">4</tspan><tspan x="316">1</tspan><tspan x="340">4</tspan><tspan x="364">1</tspan><tspan x="388">4</tspan><tspan x="412">3</tspan><tspan x="436">4</tspan><tspan x="460">1</tspan><tspan x="484">2</tspan><tspan x="508">3</tspan><tspan x="532">9</tspan><tspan x="556">9</tspan><tspan x="580">7</tspan><tspan x="604">0</tspan><tspan x="628">6</tspan><tspan x="652">0</tspan><tspan x="676">3</tspan><tspan x="700">4</tspan><tspan x="724">9</tspan><tspan x="748">5</tspan><tspan x="772">6</tspan><tspan x="796">8</tspan><tspan x="820">1</tspan><tspan x="844">4</tspan><tspan x="868">9</tspan><tspan x="892">3</tspan><tspan x="916">7</tspan><tspan x="940">3</tspan><tspan x="964">7</tspan><tspan x="988">9</tspan><tspan x="1012">8</tspan><tspan x="1036">1</tspan><tspan x="1060">3</tspan><tspan x="1084">7</tspan><tspan x="1108">4</tspan><tspan x="1132">5</tspan><tspan x="1156">3</tspan><tspan x="1180">2</tspan><tspan x="1204">1</tspan><tspan x="1228">3</tspan><tspan x="1252">0</tspan><tspan x="1276">9</tspan><tspan x="1300">9</tspan><tspan x="1324">5</tspan></text>
+    <path fill="#36243a" d="M70 61h12v8h-12z M94 61h12v8h-12z M118 51h12v8h-12z M142 111h12v8h-12z M166 71h12v8h-12z M190 121h12v8h-12z M214 111h12v8h-12z M238 141h12v8h-12z M262 71h12v8h-12z M286 91h12v8h-12z M310 61h12v8h-12z M334 91h12v8h-12z M358 61h12v8h-12z M382 91h12v8h-12z M406 81h12v8h-12z M430 91h12v8h-12z M454 61h12v8h-12z M478 71h12v8h-12z M502 81h12v8h-12z M526 141h12v8h-12z M550 141h12v8h-12z M574 121h12v8h-12z M598 51h12v8h-12z M622 111h12v8h-12z M646 51h12v8h-12z M670 81h12v8h-12z M694 91h12v8h-12z M718 141h12v8h-12z M742 101h12v8h-12z M766 111h12v8h-12z M790 131h12v8h-12z M814 61h12v8h-12z M838 91h12v8h-12z M862 141h12v8h-12z M886 81h12v8h-12z M910 121h12v8h-12z M934 81h12v8h-12z M958 121h12v8h-12z M982 141h12v8h-12z M1006 131h12v8h-12z M1030 61h12v8h-12z M1054 81h12v8h-12z M1078 121h12v8h-12z M1102 91h12v8h-12z M1126 101h12v8h-12z M1150 81h12v8h-12z M1174 71h12v8h-12z M1198 61h12v8h-12z M1222 81h12v8h-12z M1246 51h12v8h-12z M1270 141h12v8h-12z M1294 141h12v8h-12z M1318 101h12v8h-12z"/>
+  </g>
+  <g transform="translate(0 174)">
+    <use href="#card" fill="#fad0ac"/>
+    <use href="#ruling"/>
+    <rect x="17" y="8" width="39" height="35" rx="3" fill="#c43321"/>
+    <path d="M25 25.5h23" stroke="#fff7e4" stroke-width="5"/>
+    <text y="36" text-anchor="middle" fill="#36243a"><tspan x="76">1</tspan><tspan x="100">1</tspan><tspan x="124">0</tspan><tspan x="148">6</tspan><tspan x="172">1</tspan><tspan x="196">7</tspan><tspan x="220">3</tspan><tspan x="244">3</tspan><tspan x="268">4</tspan><tspan x="292">0</tspan><tspan x="316">4</tspan><tspan x="340">9</tspan><tspan x="364">1</tspan><tspan x="388">6</tspan><tspan x="412">4</tspan><tspan x="436">6</tspan><tspan x="460">9</tspan><tspan x="484">6</tspan><tspan x="508">2</tspan><tspan x="532">6</tspan><tspan x="556">1</tspan><tspan x="580">5</tspan><tspan x="604">2</tspan><tspan x="628">0</tspan><tspan x="652">9</tspan><tspan x="676">8</tspan><tspan x="700">5</tspan><tspan x="724">2</tspan><tspan x="748">6</tspan><tspan x="772">0</tspan><tspan x="796">5</tspan><tspan x="820">6</tspan><tspan x="844">0</tspan><tspan x="868">7</tspan><tspan x="892">3</tspan><tspan x="916">2</tspan><tspan x="940">1</tspan><tspan x="964">3</tspan><tspan x="988">1</tspan><tspan x="1012">5</tspan><tspan x="1036">1</tspan><tspan x="1060">5</tspan><tspan x="1084">9</tspan><tspan x="1108">9</tspan><tspan x="1132">3</tspan><tspan x="1156">7</tspan><tspan x="1180">7</tspan><tspan x="1204">9</tspan><tspan x="1228">7</tspan><tspan x="1252">7</tspan><tspan x="1276">0</tspan><tspan x="1300">3</tspan><tspan x="1324">1</tspan></text>
+    <path fill="#36243a" d="M70 61h12v8h-12z M94 61h12v8h-12z M118 51h12v8h-12z M142 111h12v8h-12z M166 61h12v8h-12z M190 121h12v8h-12z M214 81h12v8h-12z M238 81h12v8h-12z M262 91h12v8h-12z M286 51h12v8h-12z M310 91h12v8h-12z M334 141h12v8h-12z M358 61h12v8h-12z M382 111h12v8h-12z M406 91h12v8h-12z M430 111h12v8h-12z M454 141h12v8h-12z M478 111h12v8h-12z M502 71h12v8h-12z M526 111h12v8h-12z M550 61h12v8h-12z M574 101h12v8h-12z M598 71h12v8h-12z M622 51h12v8h-12z M646 141h12v8h-12z M670 131h12v8h-12z M694 101h12v8h-12z M718 71h12v8h-12z M742 111h12v8h-12z M766 51h12v8h-12z M790 101h12v8h-12z M814 111h12v8h-12z M838 51h12v8h-12z M862 121h12v8h-12z M886 81h12v8h-12z M910 71h12v8h-12z M934 61h12v8h-12z M958 81h12v8h-12z M982 61h12v8h-12z M1006 101h12v8h-12z M1030 61h12v8h-12z M1054 101h12v8h-12z M1078 141h12v8h-12z M1102 141h12v8h-12z M1126 81h12v8h-12z M1150 121h12v8h-12z M1174 121h12v8h-12z M1198 141h12v8h-12z M1222 121h12v8h-12z M1246 121h12v8h-12z M1270 51h12v8h-12z M1294 81h12v8h-12z M1318 61h12v8h-12z"/>
+  </g>
+</svg>
