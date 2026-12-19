@@ -2,7 +2,7 @@
 
 <p align="center">
   at Luminal i work on getting AI to solve open math problems and write proofs in Lean.<br />
-  i also write code for a <a href="https://digitalcommons.imsa.edu/sir_presentations/2026/session2/5/">Higgs search at&nbsp;Fermilab</a> and <a href="https://github.com/titan2022/FRC-2026-JAVA/pull/4">a robot named&nbsp;Timmy</a>.<br />
+  i also write code for a <a href="https://digitalcommons.imsa.edu/sir_presentations/2026/session2/5/">Higgs search at&nbsp;Fermilab</a>.<br />
   i'll be on <a href="https://neuralink.com/">Neuralink's</a> implant team in summer&nbsp;2027.
 </p>
 
