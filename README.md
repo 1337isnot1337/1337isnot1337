@@ -82,8 +82,11 @@ If you use my work, please credit the authors and cite [itsdavis.com](https://it
 </details>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=1337isnot1337&label=Profile%20Views&color=805e74&style=flat-square" alt="Profile Views" />
+  <a href="https://github.com/1337isnot1337/solved-conjectures">
+    <img src="https://img.shields.io/github/stars/1337isnot1337/solved-conjectures?style=flat-square&logo=github&label=solved-conjectures&labelColor=514150&color=805e74" alt="Live solved-conjectures star count" />
+  </a>
   <a href="https://github.com/1337isnot1337/DOPPLERGEIST">
     <img src="https://img.shields.io/github/stars/1337isnot1337/DOPPLERGEIST?style=flat-square&logo=github&label=DOPPLERGEIST&labelColor=514150&color=805e74" alt="Live DOPPLERGEIST star count" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=1337isnot1337&label=Profile%20Views&color=805e74&style=flat-square" alt="Profile Views" />
 </p>
