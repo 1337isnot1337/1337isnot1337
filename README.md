@@ -22,7 +22,31 @@
   <a href="https://itsdavis.com/#conjectures"><img src="assets/prints/conjectures.webp" width="15%" alt="Solved conjectures" /></a>
 </p>
 
-<h2 align="center"><a href="https://github.com/1337isnot1337/solved-conjectures">solved-conjectures</a></h2>
+<h2 align="center">
+  <a href="https://github.com/1337isnot1337/DOPPLERGEIST">DOPPLERGEIST</a>
+  <a href="https://github.com/1337isnot1337/DOPPLERGEIST/stargazers"><img src="https://img.shields.io/github/stars/1337isnot1337/DOPPLERGEIST?style=flat-square&amp;logo=github&amp;label=stars&amp;labelColor=514150&amp;color=805e74" align="center" alt="Live DOPPLERGEIST star count" /></a>
+</h2>
+
+<p align="center">
+  <a href="https://github.com/1337isnot1337/DOPPLERGEIST">
+    <img src="https://raw.githubusercontent.com/1337isnot1337/DOPPLERGEIST/main/docs/assets/dopplergeist-banner.svg" width="100%" alt="The pitch drops as the plane flies past the microphone." />
+  </a>
+</p>
+
+<p align="center">
+  i have the flight path. where was the mic?<br />
+  DOPPLERGEIST looks for places where the pitch would drop at the same rate.
+</p>
+
+<p align="center">
+  <a href="https://itsdavis.com/DOPPLERGEIST/">hear the flyover</a> &nbsp;·&nbsp;
+  <a href="https://github.com/1337isnot1337/DOPPLERGEIST/blob/main/docs/LIVERMORE_DEMO.md">Livermore demo</a>
+</p>
+
+<h2 align="center">
+  <a href="https://github.com/1337isnot1337/solved-conjectures">solved-conjectures</a>
+  <a href="https://github.com/1337isnot1337/solved-conjectures/stargazers"><img src="https://img.shields.io/github/stars/1337isnot1337/solved-conjectures?style=flat-square&amp;logo=github&amp;label=stars&amp;labelColor=514150&amp;color=805e74" align="center" alt="Live solved-conjectures star count" /></a>
+</h2>
 
 <p align="center">
   you pick an integer <i>b</i> ≥ 2. then i pick <i>k</i>.<br />
@@ -47,24 +71,6 @@
   <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status.md">verification</a>
 </p>
 
-<h2 align="center"><a href="https://github.com/1337isnot1337/DOPPLERGEIST">DOPPLERGEIST</a></h2>
-
-<p align="center">
-  <a href="https://github.com/1337isnot1337/DOPPLERGEIST">
-    <img src="https://raw.githubusercontent.com/1337isnot1337/DOPPLERGEIST/main/docs/assets/dopplergeist-banner.svg" width="100%" alt="The pitch drops as the plane flies past the microphone." />
-  </a>
-</p>
-
-<p align="center">
-  i have the flight path. where was the mic?<br />
-  DOPPLERGEIST looks for places where the pitch would drop at the same rate.
-</p>
-
-<p align="center">
-  <a href="https://itsdavis.com/DOPPLERGEIST/">hear the flyover</a> &nbsp;·&nbsp;
-  <a href="https://github.com/1337isnot1337/DOPPLERGEIST/blob/main/docs/LIVERMORE_DEMO.md">Livermore demo</a>
-</p>
-
 <details>
 <summary>more projects</summary>
 
@@ -82,11 +88,5 @@ If you use my work, please credit the authors and cite [itsdavis.com](https://it
 </details>
 
 <p align="center">
-  <a href="https://github.com/1337isnot1337/solved-conjectures">
-    <img src="https://img.shields.io/github/stars/1337isnot1337/solved-conjectures?style=flat-square&logo=github&label=solved-conjectures&labelColor=514150&color=805e74" alt="Live solved-conjectures star count" />
-  </a>
-  <a href="https://github.com/1337isnot1337/DOPPLERGEIST">
-    <img src="https://img.shields.io/github/stars/1337isnot1337/DOPPLERGEIST?style=flat-square&logo=github&label=DOPPLERGEIST&labelColor=514150&color=805e74" alt="Live DOPPLERGEIST star count" />
-  </a>
   <img src="https://komarev.com/ghpvc/?username=1337isnot1337&label=Profile%20Views&color=805e74&style=flat-square" alt="Profile Views" />
 </p>
