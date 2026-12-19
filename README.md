@@ -25,18 +25,24 @@
 <h2 align="center"><a href="https://github.com/1337isnot1337/solved-conjectures">solved-conjectures</a></h2>
 
 <p align="center">
-  <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/results/caiolo-ferroni-hoster/PROOF.md">
-    <img src="assets/discriminants.svg" width="100%" alt="Two punch cards, each starting with a minus sign. The two discriminants at q = 17 are both negative." />
-  </a>
+  you pick an integer <i>b</i> ≥ 2. then i pick <i>k</i>.<br />
+  can i color 1 through <i>b</i><sup><i>k</i></sup> red or blue so that <em>every</em> <i>k</i>-term arithmetic progression is between 49% and 51%&nbsp;red?
 </p>
 
 <p align="center">
-  you can ignore all 106 digits.<br />
-  both discriminants are negative at <i>q</i> = 17. <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/caiolo-ferroni-hoster">the&nbsp;Caiolo–Ferroni–Hoster conjecture is false.</a>
+  you can pick a googolplex and i still win.<br />
+  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-176-proportional">Codex's proposed proof of Erdős #176</a> works for all sufficiently large <i>k</i>.
 </p>
 
 <p align="center">
-  <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/CaioloFerroniHoster.lean">Lean proof</a> &nbsp;·&nbsp;
+  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/steinke-zakynthinou-thresholds">Steinke–Zakynthinou</a> · a proper threshold learner with at most 300 nats of CMI
+  <sup><a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SteinkeZakynthinou.lean">Lean</a></sup><br />
+  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/ruzsa-uniform-progressions">Ruzsa</a> · Fourier-uniform sets with very few four-term progressions
+  <sup><a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RuzsaUniform.lean">Lean</a></sup><br />
+  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/fast-johnson-lindenstrauss">fast Johnson–Lindenstrauss</a> · <i>O</i>(<i>d</i> log(2<i>k</i>)) per vector across the full parameter range
+</p>
+
+<p align="center">
   <a href="https://itsdavis.com/solved-conjectures/">catalogue</a> &nbsp;·&nbsp;
   <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status.md">verification</a>
 </p>
