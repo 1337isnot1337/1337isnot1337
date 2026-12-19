@@ -22,52 +22,52 @@
   href="https://itsdavis.com/#conjectures"><img src="assets/prints/conjectures.webp" width="16.66%" alt="Solved conjectures" /></a>
 </p>
 
-<h2>
+<h2 align="center">
   <a href="https://github.com/1337isnot1337/DOPPLERGEIST">DOPPLERGEIST</a>
   <a href="https://github.com/1337isnot1337/DOPPLERGEIST/stargazers"><img src="https://img.shields.io/github/stars/1337isnot1337/DOPPLERGEIST?style=flat-square&amp;label=%E2%98%85&amp;labelColor=514150&amp;color=805e74" align="absmiddle" alt="Live DOPPLERGEIST star count" /></a>
 </h2>
 
-<p>
+<p align="center">
   geolocate a microphone by matching Doppler curves in audio to historical flight&nbsp;tracks.
 </p>
 
-<p>
+<p align="center">
   <a href="https://github.com/1337isnot1337/DOPPLERGEIST">
     <img src="https://raw.githubusercontent.com/1337isnot1337/DOPPLERGEIST/main/docs/assets/dopplergeist-banner.svg" width="100%" alt="The pitch drops as the plane flies past the microphone." />
   </a>
 </p>
 
-<p>
+<p align="center">
   <a href="https://itsdavis.com/DOPPLERGEIST/">hear the flyover</a> &nbsp;·&nbsp;
   <a href="https://github.com/1337isnot1337/DOPPLERGEIST/blob/main/docs/LIVERMORE_DEMO.md">Livermore demo</a>
 </p>
 
-<h2>
+<h2 align="center">
   <a href="https://github.com/1337isnot1337/solved-conjectures">solved-conjectures</a>
   <a href="https://github.com/1337isnot1337/solved-conjectures/stargazers"><img src="https://img.shields.io/github/stars/1337isnot1337/solved-conjectures?style=flat-square&amp;label=%E2%98%85&amp;labelColor=514150&amp;color=805e74" align="absmiddle" alt="Live solved-conjectures star count" /></a>
 </h2>
 
-<p>
+<p align="center">
   <strong><a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-176-proportional">Codex's proof of Erdős #176</a></strong><br />
   nearly balanced <i>k</i>‑term arithmetic progressions on superexponentially long intervals
 </p>
 
-<p>
+<p align="center">
   <strong><a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/steinke-zakynthinou-thresholds">Steinke–Zakynthinou</a></strong> &nbsp;·&nbsp; <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SteinkeZakynthinou.lean">Lean proof</a><br />
   a proper threshold learner with at most 300 nats of conditional mutual&nbsp;information
 </p>
 
-<p>
+<p align="center">
   <strong><a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/ruzsa-uniform-progressions">Ruzsa</a></strong> &nbsp;·&nbsp; <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/RuzsaUniform.lean">Lean proof</a><br />
   Fourier-uniform sets with very few four-term arithmetic progressions
 </p>
 
-<p>
+<p align="center">
   <strong><a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/fast-johnson-lindenstrauss">fast Johnson–Lindenstrauss</a></strong><br />
   dimension reduction in <i>O</i>(<i>d</i> log(2<i>k</i>)) time per vector across the full parameter range
 </p>
 
-<p>
+<p align="center">
   <a href="https://itsdavis.com/solved-conjectures/">catalogue</a> &nbsp;·&nbsp;
   <a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/docs/lean-status.md">verification&nbsp;status</a>
 </p>
