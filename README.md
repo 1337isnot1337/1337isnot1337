@@ -34,8 +34,7 @@
 </p>
 
 <p align="center">
-  i have the flight path. where was the mic?<br />
-  DOPPLERGEIST looks for places where the pitch would drop at the same rate.
+  geolocate a microphone by matching Doppler curves in audio to historical flight tracks.
 </p>
 
 <p align="center">
@@ -49,16 +48,7 @@
 </h2>
 
 <p align="center">
-  you pick an integer <i>b</i> ≥ 2. then i pick <i>k</i>.<br />
-  can i color 1 through <i>b</i><sup><i>k</i></sup> red or blue so that <em>every</em> <i>k</i>-term arithmetic progression is between 49% and 51%&nbsp;red?
-</p>
-
-<p align="center">
-  you can pick a googolplex and i still win.<br />
-  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-176-proportional">Codex's proof of Erdős #176</a> works for all sufficiently large <i>k</i>.
-</p>
-
-<p align="center">
+  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-176-proportional">Codex's proof of Erdős #176</a> · nearly balanced <i>k</i>-term arithmetic progressions on superexponentially long intervals<br />
   <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/steinke-zakynthinou-thresholds">Steinke–Zakynthinou</a> · a proper threshold learner with at most 300 nats of CMI
   <sup><a href="https://github.com/1337isnot1337/solved-conjectures/blob/main/lean/Conjectures/SteinkeZakynthinou.lean">Lean</a></sup><br />
   <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/ruzsa-uniform-progressions">Ruzsa</a> · Fourier-uniform sets with very few four-term progressions
