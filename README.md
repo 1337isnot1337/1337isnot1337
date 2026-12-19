@@ -31,7 +31,7 @@
 
 <p align="center">
   you can pick a googolplex and i still win.<br />
-  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-176-proportional">Codex's proposed proof of Erdős #176</a> works for all sufficiently large <i>k</i>.
+  <a href="https://github.com/1337isnot1337/solved-conjectures/tree/main/results/erdos-176-proportional">Codex's proof of Erdős #176</a> works for all sufficiently large <i>k</i>.
 </p>
 
 <p align="center">
